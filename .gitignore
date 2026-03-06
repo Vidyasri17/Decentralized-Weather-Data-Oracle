@@ -1,0 +1,13 @@
+node_modules/
+dist/
+build/
+.env
+.env.local
+coverage/
+artifacts/
+cache/
+typechain/
+frontend/node_modules/
+frontend/dist/
+subgraph/build/
+subgraph/generated/
